@@ -9,3 +9,7 @@
 ###
 - Jotted down game mechanic/premise ideas
 - Created one monster concept art
+
+## November 23 2026
+- Created folders (Art, Audio, UI, Scripts)
+- Imported Diamond Head Walking + Standing Art
